@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600&family=Syncopate:wght@400;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white antialiased overflow-x-hidden;
+  }
+
+  /* Esconde scrollbar nativa */
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.font-display {
+  font-family: "Syncopate", sans-serif;
+}
+.font-body {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Cursor “none” só em desktop/mouse (não destruir mobile) */
+@media (pointer: fine) {
+  body {
+    cursor: none;
+  }
+}
+
+/* Grão de filme: textura PNG base64 repetida (estável e leve) */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+
+  background-image: url("data:image/png;base64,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");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+
+  animation: grainShift 10s steps(8) infinite;
+}
+
+@keyframes grainShift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 220px 220px;
+  }
+}
+
+/* Animação Neon Defeituoso */
+@keyframes flicker {
+  0%,
+  19%,
+  21%,
+  23%,
+  25%,
+  54%,
+  56%,
+  100% {
+    opacity: 1;
+    text-shadow: 0 0 4px #fff, 0 0 10px #fff;
+  }
+  20%,
+  24%,
+  55% {
+    opacity: 0.55;
+    text-shadow: none;
+  }
+}
+.neon-defect {
+  animation: flicker 3s infinite alternate;
+}
+
+/* Smoke layer leve (pra capa “sumir em fumaça”) */
+.smoke-layer {
+  opacity: 0.15;
+  background:
+    radial-gradient(closest-side at 15% 25%, rgba(255,255,255,0.08), transparent 60%),
+    radial-gradient(closest-side at 75% 40%, rgba(255,255,255,0.06), transparent 62%),
+    radial-gradient(closest-side at 55% 80%, rgba(255,255,255,0.05), transparent 60%),
+    radial-gradient(closest-side at 35% 60%, rgba(255,255,255,0.04), transparent 65%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0px, rgba(255,255,255,0.04) 1px, transparent 2px, transparent 12px);
+  mix-blend-mode: screen;
+  animation: smokeDrift 7s ease-in-out infinite alternate;
+  transform: translateZ(0);
+}
+
+@keyframes smokeDrift {
+  0%   { transform: translate3d(-1.5%, -1%, 0) scale(1.02); }
+  100% { transform: translate3d( 1.5%,  1%, 0) scale(1.06); }
+}
+
+
+/* Fumaça leve na capa (dissolve) */
+.smoke-layer {
+  opacity: 0.15;
+  background:
+    radial-gradient(closest-side at 15% 25%, rgba(255,255,255,0.08), transparent 60%),
+    radial-gradient(closest-side at 75% 40%, rgba(255,255,255,0.06), transparent 62%),
+    radial-gradient(closest-side at 55% 80%, rgba(255,255,255,0.05), transparent 60%),
+    radial-gradient(closest-side at 35% 60%, rgba(255,255,255,0.04), transparent 65%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0px, rgba(255,255,255,0.04) 1px, transparent 2px, transparent 12px);
+  mix-blend-mode: screen;
+  animation: smokeDrift 7s ease-in-out infinite alternate;
+  transform: translateZ(0);
+}
+
+@keyframes smokeDrift {
+  0%   { transform: translate3d(-1.5%, -1%, 0) scale(1.02); }
+  100% { transform: translate3d( 1.5%,  1%, 0) scale(1.06); }
+}
+
+/* --- NEON motel anos 80 --- */
+@keyframes motelFlicker {
+  0%, 16%, 20%, 24%, 52%, 56%, 100% {
+    opacity: 1;
+    text-shadow:
+      0 0 2px rgba(255,255,255,0.75),
+      0 0 10px rgba(243, 239, 241, 0.7),
+      0 0 26px rgba(60, 232, 255, 0.55),
+      0 0 56px rgba(102, 60, 255, 0.35);
+    filter: saturate(1.15);
+  }
+  17%, 21%, 53% {
+    opacity: 0.35;
+    text-shadow: none;
+    filter: saturate(0.75);
+  }
+  22% {
+    opacity: 0.12;
+    text-shadow: none;
+  }
+}
+
+.neon-motel {
+  color: #4ac6ff;
+  animation: motelFlicker 3.1s infinite alternate;
+}
+
+/* --- Bento tilt/parallax (leve) --- */
+.bento-tilt {
+  transform: perspective(900px)
+    rotateX(calc(var(--py) * -2.8deg))
+    rotateY(calc(var(--px) * 2.8deg));
+  transition: transform 240ms ease;
+}
+
+.bento-tilt:hover {
+  transition: transform 80ms linear;
+}
+
+.bento-img {
+  transform: scale(1.08)
+    translate3d(calc(var(--px) * 12px), calc(var(--py) * 12px), 0);
+  transition: transform 650ms ease;
+}
+
+.bento-light {
+  background: radial-gradient(
+    700px circle at calc(50% + (var(--px) * 18%)) calc(50% + (var(--py) * 18%)),
+    rgba(255,255,255,0.10),
+    rgba(0,0,0,0) 60%
+  );
+  opacity: 0.55;
+}
+
+/* --- Film overlay (cinema) --- */
+.film-vignette,
+.film-scanlines,
+.film-dust,
+.film-flicker {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 55;
+}
+
+.film-vignette {
+  background: radial-gradient(circle at 50% 45%,
+    rgba(0,0,0,0) 35%,
+    rgba(0,0,0,0.45) 75%,
+    rgba(0,0,0,0.70) 100%);
+  opacity: 0.85;
+}
+
+.film-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.03),
+    rgba(255,255,255,0.03) 1px,
+    rgba(0,0,0,0) 3px,
+    rgba(0,0,0,0) 6px
+  );
+  opacity: 0.08;
+  mix-blend-mode: overlay;
+}
+
+@keyframes dustMove {
+  0% { transform: translate3d(0,0,0); opacity: 0.12; }
+  50% { transform: translate3d(-1.5%, 0.7%, 0); opacity: 0.18; }
+  100% { transform: translate3d(1%, -1.2%, 0); opacity: 0.12; }
+}
+
+.film-dust {
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.08) 0 1px, rgba(0,0,0,0) 2px),
+    radial-gradient(circle at 70% 55%, rgba(255,255,255,0.06) 0 1px, rgba(0,0,0,0) 2px),
+    radial-gradient(circle at 45% 80%, rgba(255,255,255,0.05) 0 1px, rgba(0,0,0,0) 2px),
+    radial-gradient(circle at 85% 15%, rgba(255,255,255,0.05) 0 1px, rgba(0,0,0,0) 2px);
+  opacity: 0.18;
+  animation: dustMove 6.5s ease-in-out infinite;
+}
+
+@keyframes filmFlicker {
+  0%, 100% { opacity: 0.06; }
+  8% { opacity: 0.10; }
+  9% { opacity: 0.04; }
+  52% { opacity: 0.09; }
+  53% { opacity: 0.03; }
+}
+
+.film-flicker {
+  background: rgba(255,255,255,0.04);
+  opacity: 0.06;
+  animation: filmFlicker 4.2s infinite;
+  mix-blend-mode: overlay;
+}
