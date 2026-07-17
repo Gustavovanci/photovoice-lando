@@ -1,73 +1,92 @@
-# React + TypeScript + Vite
+# PhotoVoice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Experiência digital interativa que combina composição visual, elementos 3D, animações e recursos sonoros em uma interface construída com React e TypeScript.
 
-Currently, two official plugins are available:
+## Visão geral
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O **PhotoVoice** é um projeto experimental de frontend criativo desenvolvido para explorar novas formas de apresentar conteúdo visual na web.
 
-## React Compiler
+A proposta combina imagens, áudio, movimento e elementos tridimensionais para construir uma experiência digital mais imersiva do que um portfólio convencional.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O projeto funciona como um laboratório de interação, direção visual e desenvolvimento de interfaces.
 
-## Expanding the ESLint configuration
+## O que o projeto demonstra
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- construção de uma experiência visual com React e TypeScript;
+- integração de elementos 3D com Three.js e React Three Fiber;
+- animações e transições com GSAP e Framer Motion;
+- navegação com rolagem suave utilizando Lenis;
+- organização de ativos visuais e sonoros;
+- composição de uma seção principal tridimensional por meio do componente `Hero3D`;
+- estruturação de um projeto moderno com Vite e Tailwind CSS.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Tecnologias
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| Camada | Tecnologias |
+|---|---|
+| Interface | React, TypeScript |
+| Build | Vite |
+| Estilização | Tailwind CSS, PostCSS |
+| Experiência 3D | Three.js, React Three Fiber, Drei |
+| Movimento | GSAP, Framer Motion |
+| Navegação | Lenis |
+| Qualidade de código | ESLint |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Estrutura identificada
+
+O repositório possui:
+
+- 59 arquivos analisados;
+- 16 arquivos de código;
+- 34 imagens ou arquivos SVG;
+- 2 arquivos de áudio;
+- componente `src/components/Hero3D.tsx`.
+
+## Como executar
+
+### Pré-requisitos
+
+- Node.js;
+- npm.
+
+### Instalação
+
+```bash
+git clone https://github.com/Gustavovanci/photovoice-lando.git
+cd photovoice-lando
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Depois, abra o endereço informado pelo Vite no terminal.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Decisões de produto e experiência
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+O projeto prioriza:
+
+1. impacto visual logo na primeira interação;
+2. uso de movimento para orientar a atenção;
+3. integração entre conteúdo visual e elementos sonoros;
+4. exploração de profundidade e espacialidade na interface;
+5. experiência digital como parte central da narrativa.
+
+## Valor para o portfólio
+
+Este case evidencia competências complementares aos projetos de saúde digital:
+
+- pensamento de produto;
+- direção de experiência;
+- desenvolvimento frontend;
+- prototipação de interfaces;
+- integração de bibliotecas visuais;
+- experimentação com tecnologias 3D para web.
+
+## Status
+
+Protótipo experimental em evolução.
+
+## Observação
+
+Este projeto deve ser apresentado como um case de **experiência digital e frontend criativo**, e não como uma solução assistencial ou institucional.
+
+Antes de utilizar imagens ou áudios em uma publicação comercial, é importante revisar licenças, autorizações e direitos de uso dos respectivos ativos.
